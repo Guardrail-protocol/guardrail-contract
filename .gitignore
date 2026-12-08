@@ -1,0 +1,8 @@
+/target
+**/target
+**/*.wasm
+**/test_snapshots/
+.env*
+.DS_Store
+.idea
+.vscode
