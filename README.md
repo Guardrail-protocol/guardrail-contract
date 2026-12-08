@@ -109,7 +109,7 @@ Release builds keep `overflow-checks = true`.
 Prerequisites: Rust stable with `wasm32-unknown-unknown`, and [stellar-cli](https://developers.stellar.org/docs/tools/cli).
 
 ```bash
-git clone https://github.com/Devcyprian/guardrail-contract
+git clone https://github.com/Guardrail-protocol/guardrail-contract
 cd guardrail-contract
 cargo test                 # 7 tests
 stellar contract build     # builds the wasm
@@ -179,16 +179,16 @@ stellar contract invoke --id <CONTRACT_ID> --source agent --network testnet -- s
 
 ## Contributing
 
-Issues labelled `good first issue` are ready to pick up. Comment on the issue, open a PR, and make sure `cargo fmt` and `cargo test` pass. See the [contributing guide](https://github.com/Devcyprian/guardrail-docs/blob/main/CONTRIBUTING.md).
+Issues labelled `good first issue` are ready to pick up. Comment on the issue, open a PR, and make sure `cargo fmt` and `cargo test` pass. See the [contributing guide](https://github.com/Guardrail-protocol/guardrail-docs/blob/main/CONTRIBUTING.md).
 
 ## Ecosystem
 
 | Repo | What |
 |------|------|
-| [guardrail-contract](https://github.com/Devcyprian/guardrail-contract) | Soroban vault (you are here) |
-| [guardrail-frontend](https://github.com/Devcyprian/guardrail-frontend) | Next.js dashboard with Freighter |
-| [guardrail-docs](https://github.com/Devcyprian/guardrail-docs) | Design notes, contributing guide, roadmap |
-| [bitscan](https://github.com/Devcyprian/bitscan) | Static analyzer that checks Soroban contracts for these agent-policy patterns |
+| [guardrail-contract](https://github.com/Guardrail-protocol/guardrail-contract) | Soroban vault (you are here) |
+| [guardrail-frontend](https://github.com/Guardrail-protocol/guardrail-frontend) | Next.js dashboard with Freighter |
+| [guardrail-docs](https://github.com/Guardrail-protocol/guardrail-docs) | Design notes, contributing guide, roadmap |
+| [bitscan](https://github.com/Bitscan-dev/bitscan) | Static analyzer that checks Soroban contracts for these agent-policy patterns |
 
 ## License
 
